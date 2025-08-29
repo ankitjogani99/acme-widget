@@ -1,0 +1,11 @@
+/vendor/
+
+# PHPUnit cache
+.phpunit.result.cache
+.phpunit.cache/
+
+# IDE/OS noise
+.idea/
+.vscode/
+.DS_Store
+EOF
