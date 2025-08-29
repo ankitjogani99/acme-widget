@@ -8,7 +8,7 @@ use PHPUnit\Framework\TestCase;
 use App\Domain\{Catalogue, Product, Money, DeliveryRules, Basket};
 use App\Domain\Offer\RedWidgetSecondHalfPrice;
 
-final class BasketTest extends TestCase {
+class BasketTest extends TestCase {
     private function basket(): Basket {
         $catalogue = new Catalogue([
             new Product('R01', 'Red Widget', Money::fromFloat(32.95)),

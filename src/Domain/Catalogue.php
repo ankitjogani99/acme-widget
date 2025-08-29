@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace App\Domain;
 
-final class Catalogue {
+class Catalogue {
     /**
      * @var array<string, Product>
      */

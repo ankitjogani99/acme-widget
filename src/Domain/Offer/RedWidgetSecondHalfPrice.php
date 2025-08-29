@@ -6,7 +6,7 @@ namespace App\Domain\Offer;
 
 use App\Domain\Money;
 
-final class RedWidgetSecondHalfPrice implements Offer {
+class RedWidgetSecondHalfPrice implements Offer {
     private const CODE = 'R01';
 
     public function discount(array $quantities, callable $productByCode): Money {
